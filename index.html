@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bombay Malik - Cricket Analyst</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '23958354667170119'); 
+      fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none" 
+           src="https://www.facebook.com/tr?id=23958354667170119&ev=PageView&noscript=1"/>
+    </noscript>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        body {
+            background: url('https://raw.githubusercontent.com/onlinetipper/mkbhai/c6b2692504d27f593580e6d4cb3b7284f8d88588/blackf.jpg') no-repeat center center fixed;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .main-name {
+            font-size: 36px;
+            font-weight: 900;
+            text-decoration: underline;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .profile-circle {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid white;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .timer-val {
+            font-size: 80px;
+            font-weight: 900;
+            line-height: 1;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .timer-text {
+            font-size: 20px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .btn {
+            background: #3b4cca;
+            color: white;
+            text-decoration: none;
+            padding: 18px 25px;
+            border-radius: 15px;
+            font-weight: 700;
+            font-size: 18px;
+            width: 90%;
+            display: block;
+            border: 2px solid rgba(255,255,255,0.2);
+            margin-bottom: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            animation: pulse-effect 1.5s infinite;
+        }
+
+        @keyframes pulse-effect {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        .footer-text {
+            font-size: 22px;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-title">✌️ Dubai No 1 Cricket Analyst ✌️</div>
+        <div class="main-name">Bombay Malik</div>
+
+        <div class="profile-circle">
+            <img src="https://raw.githubusercontent.com/onlinetipper/mkbhai/c6b2692504d27f593580e6d4cb3b7284f8d88588/blackf.jpg" alt="Profile">
+        </div>
+
+        <div class="timer-val" id="seconds">08</div>
+        <div class="timer-text">Seconds</div>
+
+        <a href="https://t.me/+EH6DTNthtcc5N2I1" class="btn">
+            🚀 JOIN NOW FOR FREE CHANNEL <br> BOMBAY MALIK
+        </a>
+
+        <div class="footer-text">🤝 World Record By Bombay Malik 🤝</div>
+    </div>
+
+    <script>
+        let time = 8;
+        const timerElement = document.getElementById('seconds');
+
+        const countdown = setInterval(() => {
+            time--;
+            if (time >= 0) {
+                timerElement.innerText = time < 10 ? "0" + time : time;
+            } else {
+                clearInterval(countdown);
+                // Yahan button disable karne wala code nahi dala gaya hai
+                // Taaki button active rahe.
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
